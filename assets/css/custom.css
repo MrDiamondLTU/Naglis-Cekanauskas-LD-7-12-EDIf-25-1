@@ -613,3 +613,14 @@ p {
 @media (max-width: 576px) {
   .sp-profile { flex-direction: column; text-align: center; }
 }
+
+/* "Mano darbai" mygtukas – baltas tekstas */
+.about .intro-content .cta-group .btn-ghost {
+  color: #ffffff !important;
+  background: transparent;
+  border: 2px solid #4fc3f7;
+}
+.about .intro-content .cta-group .btn-ghost:hover {
+  background: #4fc3f7;
+  color: #0b1419 !important;
+}
