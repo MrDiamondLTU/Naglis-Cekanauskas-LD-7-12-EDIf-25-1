@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Įgūdžiai – Naglis Čekanauskas CV</title>
+  <meta name="description" content="Naglio Čekanausko asmeninė CV svetainė">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: FolioOne
+  * Template URL: https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/
+  * Updated: Aug 23 2025 with Bootstrap v5.3.7
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="skills-page">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Pagrindinis</a></li>
+          <li><a href="about.html">Apie mane</a></li>
+          <li><a href="resume.html">Patirtis</a></li>
+          <li><a href="services.html">Paslaugos</a></li>
+          <li><a href="portfolio.html">Atlikti darbai</a></li>
+          <li><a href="skills.html" class="active">Įgūdžiai</a></li>
+          <li><a href="contact.html">Kontaktai</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="https://github.com/MrDiamondLTU" class="github" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Skills Progress Section -->
+    <section id="skills-progress" class="skills-progress section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Įgūdžių progresas</h2>
+        <p>Keiskite įgūdžių būsenas ir stebėkite, kaip auga patirtis, lygis ir rangas.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 mb-4">
+
+          <!-- Profilis: ikonėlė, lygis, rangas, XP, progreso juosta -->
+          <div class="col-lg-5">
+            <div class="sp-card sp-profile">
+              <img id="userAvatar" src="assets/img/avatar-1.svg" alt="Vartotojo ikonėlė" class="sp-avatar">
+              <div class="sp-profile-info">
+                <div class="sp-level">Lygis <span id="userLevel">1</span></div>
+                <div class="sp-rank" id="userRank">Pradedantysis</div>
+                <div class="sp-xp"><span id="totalXp">0</span> XP</div>
+                <div class="sp-progress">
+                  <div class="sp-progress-fill" id="xpProgressFill"></div>
+                </div>
+                <div class="sp-progress-text" id="xpProgressText"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Statistika -->
+          <div class="col-lg-3">
+            <div class="sp-card sp-stats">
+              <h4>Statistika</h4>
+              <div class="sp-stat"><span>Iš viso įgūdžių</span><strong id="statTotal">0</strong></div>
+              <div class="sp-stat"><span>Atlikta</span><strong id="statDone">0</strong></div>
+              <div class="sp-stat"><span>Atlikta procentais</span><strong id="statPercent">0%</strong></div>
+            </div>
+          </div>
+
+          <!-- Pasiekimai -->
+          <div class="col-lg-4">
+            <div class="sp-card">
+              <h4>Pasiekimai</h4>
+              <div id="achievements" class="sp-achievements"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Kanban lenta: kortelės generuojamos su JavaScript -->
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="sp-column">
+              <h4>Planuojama <span class="sp-count" id="count-planuojama">0</span></h4>
+              <div class="sp-list" id="col-planuojama"></div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="sp-column">
+              <h4>Mokomasi <span class="sp-count" id="count-mokomasi">0</span></h4>
+              <div class="sp-list" id="col-mokomasi"></div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="sp-column">
+              <h4>Atlikta <span class="sp-count" id="count-atlikta">0</span></h4>
+              <div class="sp-list" id="col-atlikta"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button type="button" id="resetSkills" class="btn">Atstatyti pradinę būseną</button>
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Progress Section -->
+
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Naglis Čekanauskas</strong> <span>2026. Visos teisės saugomos<br></span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://github.com/MrDiamondLTU" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/skills.js"></script>
+
+</body>
+
+</html>

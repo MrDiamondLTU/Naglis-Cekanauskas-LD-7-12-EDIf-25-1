@@ -437,3 +437,179 @@ p {
   font-weight: 700;
   color: #4fc3f7;
 }
+
+/* ===== 12 LD – Įgūdžių progreso modulis ===== */
+.skills-progress h4 {
+  color: #f2f6f8;
+  margin-bottom: 16px;
+}
+.sp-card,
+.sp-column {
+  background: #15242c;
+  border: 1px solid rgba(79, 195, 247, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  padding: 22px;
+  height: 100%;
+}
+
+/* Profilis */
+.sp-profile {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.sp-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #4fc3f7;
+  background: #0f1b21;
+  flex-shrink: 0;
+}
+.sp-profile-info { flex: 1; }
+.sp-level {
+  font-family: var(--heading-font);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #f2f6f8;
+}
+.sp-rank {
+  color: #4fc3f7;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.sp-xp {
+  color: #ffb74d;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.sp-progress {
+  height: 14px;
+  background: #0f1b21;
+  border: 1px solid rgba(79, 195, 247, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sp-progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #4fc3f7, #66bb6a);
+  transition: width 0.5s ease;
+}
+.sp-progress-text {
+  font-size: 0.85rem;
+  color: #d5dee3;
+  margin-top: 6px;
+}
+
+/* Statistika */
+.sp-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(79, 195, 247, 0.12);
+  color: #d5dee3;
+}
+.sp-stat strong { color: #4fc3f7; font-size: 1.1rem; }
+
+/* Pasiekimai */
+.sp-achievements {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sp-achievement {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border: 1px dashed rgba(213, 222, 227, 0.3);
+  border-radius: 10px;
+  opacity: 0.45;
+  filter: grayscale(1);
+  transition: all 0.3s ease;
+}
+.sp-achievement i { font-size: 1.5rem; color: #d5dee3; }
+.sp-achievement strong { display: block; color: #f2f6f8; }
+.sp-achievement small { color: #d5dee3; }
+.sp-achievement.unlocked {
+  opacity: 1;
+  filter: none;
+  border: 1px solid #ffb74d;
+  background: rgba(255, 183, 77, 0.08);
+  box-shadow: 0 0 12px rgba(255, 183, 77, 0.25);
+}
+.sp-achievement.unlocked i { color: #ffb74d; }
+
+/* Kanban */
+.sp-column h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #4fc3f7;
+}
+.sp-count {
+  background: #4fc3f7;
+  color: #0b1419;
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-size: 0.9rem;
+}
+.sp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 80px;
+}
+.sp-skill {
+  background: #0f1b21;
+  border-left: 4px solid #90a4ae;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.sp-skill-mokomasi { border-left-color: #ffb74d; }
+.sp-skill-atlikta  { border-left-color: #66bb6a; }
+.sp-skill-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.sp-skill-name { color: #f2f6f8; font-weight: 700; }
+.sp-skill-xp {
+  color: #ffb74d;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.sp-skill-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+/* Perrašom bendrą button stilių iš viršaus */
+.sp-skill-buttons .sp-status-btn {
+  background: transparent;
+  color: #d5dee3 !important;
+  border: 1px solid rgba(79, 195, 247, 0.4);
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.sp-skill-buttons .sp-status-btn:hover {
+  background: #4fc3f7;
+  color: #0b1419 !important;
+  transform: none;
+  box-shadow: none;
+}
+.sp-skill-buttons .sp-status-btn.active {
+  background: #4fc3f7;
+  color: #0b1419 !important;
+  cursor: default;
+}
+
+@media (max-width: 576px) {
+  .sp-profile { flex-direction: column; text-align: center; }
+}
