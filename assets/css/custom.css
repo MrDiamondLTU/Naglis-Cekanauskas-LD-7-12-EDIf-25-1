@@ -377,3 +377,63 @@ p {
   background: #4fc3f7;
   color: #0b1419 !important;
 }
+/* ===== 11 LD – kontaktų forma ===== */
+.contact .contact-form .form-label {
+  color: #d5dee3;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.contact .contact-form .form-control.is-invalid {
+  border-color: #ef5350;
+  box-shadow: 0 0 0 2px rgba(239, 83, 80, 0.25);
+  background-image: none;
+}
+.contact .contact-form .form-control.is-valid {
+  border-color: #66bb6a;
+  background-image: none;
+}
+.contact .contact-form .field-error {
+  color: #ef5350;
+  font-size: 0.85rem;
+  min-height: 1.2em;
+  margin-top: 4px;
+}
+.contact .contact-form .form-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.contact .contact-form .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.contact .contact-form .btn:disabled:hover {
+  background: transparent;
+  color: #ffffff !important;
+}
+.contact .contact-form .btn-clear {
+  border-color: #ffb74d;
+}
+.contact .contact-form .btn-clear:hover {
+  background: #ffb74d;
+}
+.contact .form-result {
+  margin-top: 30px;
+  padding: 20px 25px;
+  background: #15242c;
+  border: 1px solid rgba(79, 195, 247, 0.25);
+  border-radius: 12px;
+}
+.contact .form-result p {
+  margin-bottom: 0.3rem;
+}
+.contact .form-result .form-average {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #4fc3f7;
+}
